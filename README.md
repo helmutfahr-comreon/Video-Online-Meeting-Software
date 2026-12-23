@@ -24,7 +24,7 @@ Für diese Kalender gibt es zusätzliche Add-Ins. Sie sind nicht in den Download
 | Add-In | Funktion | Hinweis |
 |---|---|---|
 | **Roundcube-Kalender** (optional) | Meetingraum direkt im Termin-Dialog anlegen, aktualisieren und löschen | Installation durch den Administrator des Mailservers |
-| **Google Kalender** (optional) | Meetingraum über „Videokonferenz hinzufügen“ anlegen | In Erprobung |
+| **Google Kalender** (optional) | Meetingraum über „Videokonferenz hinzufügen“ anlegen | Einrichtung je Benutzerkonto |
 
 Der Zugangsschlüssel ist derselbe wie für Outlook.
 
