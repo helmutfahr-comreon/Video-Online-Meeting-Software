@@ -17,6 +17,17 @@ Dieses Repository stellt die Outlook-Add-Ins zum Download bereit.
 
 Für beide Varianten brauchen Sie einen persönlichen Zugangsschlüssel (beginnt mit `w365u_`). Teilnehmende brauchen keine Installation.
 
+## Optional: weitere Kalender
+
+Für diese Kalender gibt es zusätzliche Add-Ins. Sie sind nicht in den Downloads enthalten und auf [Anfrage](https://www.fahr.it/impressum/) erhältlich.
+
+| Add-In | Funktion | Hinweis |
+|---|---|---|
+| **Roundcube-Kalender** (optional) | Meetingraum direkt im Termin-Dialog anlegen, aktualisieren und löschen | Installation durch den Administrator des Mailservers |
+| **Google Kalender** (optional) | Meetingraum über „Videokonferenz hinzufügen“ anlegen | In Erprobung |
+
+Der Zugangsschlüssel ist derselbe wie für Outlook.
+
 # Klassisches Outlook (OnlineMeeting-Setup.exe)
 
 ## Voraussetzungen
