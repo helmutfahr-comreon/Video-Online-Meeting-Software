@@ -3,6 +3,10 @@
 Videomeetings direkt im Browser, geplant aus dem Outlook-Kalender.
 Dieses Repository stellt die Outlook-Add-Ins zum Download bereit.
 
+## Lizenz kaufen
+
+**[Zugangsschlüssel bei Digistore24 kaufen](https://www.digistore24.com/product/799164)**
+
 ## Download
 
 | Ihr Outlook | Datei |
@@ -31,7 +35,7 @@ Für beide Varianten brauchen Sie einen persönlichen Zugangsschlüssel (beginnt
 ## Einrichtung
 
 1. In Outlook einen neuen Termin öffnen. Im Reiter **Termin** finden Sie den Bereich **Online Meeting**.
-2. Auf **Lizenz Setup** klicken und den Zugangsschlüssel eingeben. Sie erhalten ihn nach dem Kauf oder von Ihrem Administrator.
+2. Auf **Lizenz Setup** klicken und den Zugangsschlüssel eingeben. Sie erhalten ihn nach dem [Kauf bei Digistore24](https://www.digistore24.com/product/799164) oder von Ihrem Administrator.
 
 Der Schlüssel wird verschlüsselt in Ihrem Windows-Benutzerprofil gespeichert. Jeder Schlüssel ist für eine Organisatorin oder einen Organisator bestimmt, bitte geben Sie ihn nicht weiter.
 
