@@ -3,6 +3,11 @@
 Videomeetings direkt im Browser, geplant aus dem Outlook-Kalender.
 Dieses Repository stellt die Outlook-Add-Ins zum Download bereit.
 
+## Broschüre
+
+- [Broschüre (Deutsch, PDF)](../../releases/latest/download/Videomeetings-direkt-im-Browser.pdf)
+- [Brochure (English, PDF)](../../releases/latest/download/Brochure-english.pdf)
+
 ## Lizenz kaufen
 
 **[Zugangsschlüssel bei Digistore24 kaufen](https://www.digistore24.com/product/799164)**
