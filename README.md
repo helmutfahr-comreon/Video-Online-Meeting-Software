@@ -14,6 +14,16 @@ Dieses Repository stellt die Outlook-Add-Ins zum Download bereit.
 
 **[Zugangsschlüssel bei Digistore24 kaufen](https://www.digistore24.com/product/799164)**
 
+## Demo testen (ohne Lizenz)
+
+Demo-Schlüssel: `w365u_demo-online-meeting`
+
+- **15 Minuten** je Meeting, gezählt wird die Zeit, in der Organisator und Teilnehmer gemeinsam im Raum sind
+- **5 Tage** ab dem ersten Meeting
+- **Klassisches Outlook:** Add-In installieren und **Lizenz Setup** öffnen. Ist noch kein Schlüssel gespeichert, ist der Demo-Schlüssel bereits eingetragen: **OK** klicken.
+- **Neues Outlook:** in der Seitenleiste **Demo testen** wählen
+- Ein Demo-Raum kann nur über den Internetanschluss geändert oder gelöscht werden, über den er angelegt wurde. Den Demo-Schlüssel benutzen alle gemeinsam, verwenden Sie die Demo deshalb nicht für vertrauliche Gespräche.
+
 ## Download
 
 | Ihr Outlook | Datei |

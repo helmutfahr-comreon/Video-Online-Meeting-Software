@@ -14,6 +14,16 @@ This repository provides the Outlook add-ins for download.
 
 **[Buy an access key at Digistore24](https://www.digistore24.com/product/799164)**
 
+## Try the demo (no license)
+
+Demo key: `w365u_demo-online-meeting`
+
+- **15 minutes** per meeting, counting the time organizer and participant are in the room together
+- **5 days** from the first meeting
+- **Classic Outlook:** install the add-in and open **Lizenz Setup**. If no key is stored yet, the demo key is already filled in: click **OK**.
+- **New Outlook:** choose **Try the demo** in the side panel
+- A demo room can only be changed or deleted from the internet connection it was created on. The demo key is shared by everyone, so do not use the demo for confidential conversations.
+
 ## Download
 
 | Your Outlook | File |
